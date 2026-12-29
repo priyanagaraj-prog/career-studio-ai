@@ -1,0 +1,27 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Career Studio AI</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css"></head><body>
+<header><strong>Career Studio AI</strong><nav><a href="#analyzer">Analyzer</a><a href="#guide">How it works</a><a href="#past">History</a></nav></header>
+<main>
+<section class="hero"><h1>Understand your potential. Engineer your next opportunity.</h1>
+<p>Compare your resume with a real job, see what is missing, and get a plan to close the gap.</p><a class="btn" href="#analyzer">Analyze my resume</a></section>
+<section id="guide"><h2>How it works</h2><ol><li>Add your resume as text or PDF.</li><li>Paste the job you want.</li><li>Get a match estimate, roadmap, interview questions and a chat advisor.</li></ol>
+<p><b>Career insight:</b> Show evidence for each skill, such as a project, a result or a certificate.</p></section>
+<form id="analyzer"><div class="card"><h2>Your resume</h2>
+<label>PDF (up to 3 MB)<input type="file" id="pdf" accept="application/pdf"></label>
+<label>Resume text (check and edit before analyzing)<textarea id="resume" rows="14" minlength="100" maxlength="20000" required></textarea></label></div>
+<div class="card"><h2>Target job</h2>
+<label>Job title<input id="title" minlength="2" maxlength="120" required></label>
+<label>Company (optional)<input id="company" maxlength="120"></label>
+<label>Job description<textarea id="description" rows="7" minlength="50" maxlength="10000" required></textarea></label>
+<label>Required skills and qualifications<textarea id="skills" rows="3" maxlength="3000"></textarea></label></div>
+<button id="go">Analyze resume</button></form>
+<p id="status" role="status"></p>
+<section id="results" hidden><h2>Your report</h2><p>Scores are AI-generated estimates, not official ATS scores.</p>
+<div id="report"></div><button id="print">Print or save as PDF</button>
+<div id="chatbox" class="card"><h2>Ask your career assistant</h2><div id="log"></div>
+<form id="chat"><input id="question" minlength="2" maxlength="1000" required aria-label="Question" placeholder="Which skill should I learn first?"><button id="ask">Ask</button></form></div></section>
+<section id="past"><h2>History</h2><p>Saved only in this browser.</p><ul id="history"></ul><button id="clear">Clear history</button></section>
+</main><footer>Career Studio AI. Your text is sent to Google Gemini for analysis.</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script><script src="app.js"></script></body></html>
